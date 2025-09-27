@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* variables */
+:root{
+    --primary: blueviolet;
+    --secondary: #2A2B3F;
+}
+/* this is navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+     padding: 10px;
+
+}
+
+.navbar_s1_img{
+    width: 100px;
+
+}
+
+.navbar_s2_input{
+    all: unset;
+    width: 100%;
+}
+
+.navbar_s2{
+    display: flex;
+    gap: 5px;
+    border: 1px solid var(--primary);
+    width: 60%;
+    border-radius: 20px;
+    padding: 10px ;
+}
+.navbar_s3{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.login{
+    all: unset;
+    border: 1px solid var(--primary);
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: flex;
+
+    
+   
+}
+.sign{
+    all: unset;
+
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    
+}
+.content{
+    display: flex;
+    justify-content: space-evenly;
+   
+     margin-bottom: 5px;
+}
+p{
+     padding: 10px;
+   
+    cursor:pointer;
+}
+.content p:hover{
+    background-color: var(--primary );
+    color: white;
+}
+
+a{
+   all: unset;
+}
+
+.banner img{
+    width: 100%;
+    height: 40%;
+}
+.center{
+    display: flex;
+    justify-content: center;
+  padding-top: 10px;
+}
+
+.training{
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--secondary);
+    color: aliceblue;
+    width: 70%;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+.training_btn1{
+    all: unset;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+.training_btn2 {
+    all: unset;
+    border: 2px solid;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+     gap: 5px;
+     cursor: pointer;
+     font-weight: bold;
+
+}
+.training_s2{
+    display: flex;
+    gap: 10px;
+}
+
+.card_btn{
+    all: unset;
+    background-color: #C2E9EB;
+    padding: 5px;
+    border-radius: 5px;
+    color: rgb(65, 108, 103);
+
+    
+    
+
+}
+.course_1{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    
+    border-radius: 10px;
+    width: 300px;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 10px;
+    
+   
+    
+}
+
+.card_img{
+    border-radius:10px 10px 0px 0px;
+}
+.course{
+    
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 15px;
+    flex-wrap: wrap;
+}
+
+.card_s1{
+    align-items: center;
+    padding: 10px;
+}
+.card_s2{
+    color: #959797;
+}
+.card_s3{
+    color: #959797;
+}
+.c_btn{
+  all: unset;
+  color: var(--primary);
+  border: 1px solid;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+.course_btn{
+    padding: 40px ;
+}
+.s_img{
+   
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.topic{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+   
+  
+    
+}
+.t1 {
+    border: 1px solid;
+    padding: 10px;
+    margin-left: 10px;
+    flex-basis: 30%;
+    margin: 10px;
+    flex-grow: 1;
+    font-weight: bold;
+    text-align: center;
+     transition: .5s;
+  
+ 
+}
+.t1:hover{
+    border: 3px solid var(--primary);
+  transition: .5s;
+}
+
+.ending{
+    background-color: var(--secondary);
+    color: white;
+    padding: 20px;
+    display: flex;
+    border: 1px solid white;
+}
+.end_img{
+    display: flex;
+  margin-left: 10px;
+
+    
+}
+.log{
+    display: flex;
+    padding-left: 300px;
+}
+.footer{
+    background-color: rgb(8, 8, 44);
+    font-size: 15px;
+
+}
+
+.footer_s1{
+    
+    color: white;
+    display: flex;
+   justify-content: space-between;
+   padding: 50px; 
+   
+
+  
+    
+}
+.footer_s2{
+    display: flex;
+    border: 1px solid white;
+    padding: 10px;
+    color: white;
+    justify-content: space-between ;
+    align-items: center;
+    
+    
+}
+
+.footer_logo{
+    width: 100px; 
+    padding-left: 10px;
+    
+}
+.footer_img{
+    display: flex;
+    padding-left: 10px;
+}
+
+.poster{
+    background-color: #2A2B3F;
+    color: white;
+    display: flex;
+    border-radius: 30px;
+    margin: 50px;
+    align-items: center;
+    padding: 100px;
+}   
+.sub_s1{
+    display: flex;
+   
+}
+.sub_s1 p{
+    flex-grow: 1;
+}
+.sub_s2{
+    display: flex;
+}
+
+
+.sub_s2 p{
+    flex-grow: 1;
+   
+}
+.poster_btn{
+    all: unset;
+    background-color: blueviolet;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
